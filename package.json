@@ -1,0 +1,33 @@
+{
+  "name": "symptom-drug-signal-miner",
+  "version": "1.0.0",
+  "description": "症状-药物信号挖掘系统：从电子病历中自动提取症状变化与用药的时序关联，构建科室级药物不良反应信号知识图谱",
+  "main": "bin/cli.js",
+  "bin": {
+    "sdsm": "./bin/cli.js",
+    "symptom-drug-signal-miner": "./bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "npm link || true",
+    "prepublish": "npm link || true"
+  },
+  "keywords": [
+    "drug-safety",
+    "pharmacovigilance",
+    "signal-detection",
+    "hospital",
+    "medical",
+    "emr",
+    "his"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  }
+}
